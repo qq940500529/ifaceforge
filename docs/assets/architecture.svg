@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 514" role="img" aria-labelledby="title">
+<title id="title">IfaceForge 运行架构与数据流</title>
+<style>text{font-family:system-ui,"Microsoft YaHei",sans-serif;fill:#182d49;font-size:19px;font-weight:650}.sub{font:15px Consolas,monospace;fill:#485e78}.num{fill:#59708d;font-size:14px;letter-spacing:2px}</style>
+<rect width="940" height="514" rx="18" fill="#f2f6fc"/>
+<defs><marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0L6 3L0 6" fill="#7391b7"/></marker></defs>
+<g stroke="#7391b7" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M251 107V144"/>
+<path d="M689 107V144"/>
+<path d="M470 217V249"/>
+<path d="M191 325V369"/>
+<path d="M470 325V369"/>
+<path d="M749 325V369"/>
+</g>
+<g transform="translate(32 30)" text-anchor="middle"><rect width="438" height="72" rx="11" fill="#fff" stroke="#c4d5ec"/><text x="219" y="30">桌面窗口  /  Electron</text><text class="sub" x="219" y="55">React  →  Preload  →  Main</text></g>
+<g transform="translate(486 30)" text-anchor="middle"><rect width="422" height="72" rx="11" fill="#fff" stroke="#c4d5ec"/><text x="211" y="30">命令行  /  ifg</text><text class="sub" x="211" y="55">CLI  ·  JSON  ·  AI</text></g>
+<g transform="translate(32 146)" text-anchor="middle"><rect width="876" height="72" rx="11" fill="#dceaff" stroke="#c4d5ec"/><text x="438" y="30">本地服务与任务引擎</text><text class="sub" x="438" y="55">Service  →  Engine  ·  Worker Threads</text></g>
+<g transform="translate(32 251)" text-anchor="middle"><rect width="876" height="72" rx="11" fill="#e5e4fc" stroke="#c4d5ec"/><text x="438" y="30">应用层  /  Workbench</text><text class="sub" x="438" y="55">Catalog  ·  Git  ·  Tests  ·  Wiki</text></g>
+<g transform="translate(32 371)" text-anchor="middle"><rect width="272" height="72" rx="11" fill="#fff" stroke="#c4d5ec"/><text x="136" y="30">扫描与版本</text><text class="sub" x="136" y="55">Scanner  /  Git</text></g>
+<g transform="translate(334 371)" text-anchor="middle"><rect width="272" height="72" rx="11" fill="#fff" stroke="#c4d5ec"/><text x="136" y="30">协议与执行</text><text class="sub" x="136" y="55">HTTP  /  MCP</text></g>
+<g transform="translate(636 371)" text-anchor="middle"><rect width="272" height="72" rx="11" fill="#fff" stroke="#c4d5ec"/><text x="136" y="30">项目存储</text><text class="sub" x="136" y="55">Repository  /  SQLite</text></g>
+<text x="470" y="485" text-anchor="middle" class="num">共享任务路径  ·  CLI 本地命令也可直接进入应用层</text></svg>

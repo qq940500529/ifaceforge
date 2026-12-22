@@ -254,6 +254,7 @@ it('verifies Express receivers, preserves client calls as evidence, and reports 
       'api.route("/documented").get(respond);',
       'function render(api) { api.get("/shadowed", respond); }',
       'api.get(pathFromConfig, respond);',
+      'let replaced = web(); replaced = otherClient; replaced.get("/reassigned", respond);',
       'const other = new Map(); other.get("/map-only");',
     ].join('\n'),
   );

@@ -55,6 +55,7 @@
 | 安装、添加项目和使用桌面                | [用户手册](docs/workbench.md)                                                          |
 | 脚本调用或 AI 接入                      | [CLI 参考](docs/cli.md) · [AI 调用指南](docs/cli-agent.md)                             |
 | 编写可扫描、可验证的 API、MCP 与 Skills | [开发指南](docs/developer-guide.md)                                                    |
+| 理解项目结构、数据流和依赖              | [架构导读](docs/architecture.md)                                                       |
 | 查看发行变化与参与开发                  | [更新日志](CHANGELOG.md) · [构建和发行](docs/release.md) · [贡献指南](CONTRIBUTING.md) |
 
 <details>
