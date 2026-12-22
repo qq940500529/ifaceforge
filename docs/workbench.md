@@ -21,7 +21,7 @@
 自动化使用同一个 EXE。以下 PowerShell 示例为当前用户安装，等待安装程序退出并检查退出码。
 
 ```powershell
-$installer = (Resolve-Path '.\IfaceForge-1.0.1-win-x64.exe').Path
+$installer = (Resolve-Path '.\IfaceForge-1.0.2-win-x64.exe').Path
 $install = Join-Path $env:LOCALAPPDATA 'Programs\IfaceForge'
 $result = Start-Process -FilePath $installer -ArgumentList "/S /currentuser /STARTMENU=1 /DESKTOP=0 /D=$install" -WindowStyle Hidden -Wait -PassThru
 if ($result.ExitCode -ne 0) { throw "IfaceForge 安装失败，退出码 $($result.ExitCode)" }

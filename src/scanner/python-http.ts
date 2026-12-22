@@ -217,7 +217,9 @@ export function scanPythonHttp(
         return value && typeof value === 'object' && 'capture' in value ? value : undefined;
       }
       if (node.name !== 'MemberExpression') return;
-      const [name, open, index, close] = children(node);
+      const [name, subscript] = children(node);
+      if (subscript?.name !== 'Subscript') return;
+      const [open, index, close] = children(subscript);
       if (!name || open?.name !== '[' || index?.name !== 'Number' || close?.name !== ']') return;
       const match = known.get(raw(name));
       const ordinal = Number(raw(index));

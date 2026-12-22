@@ -38,7 +38,10 @@ function target(path: NodePath, depth = 0): Target | undefined {
   if (depth > 12) return;
   if (path.isIdentifier()) {
     const binding = path.scope.getBinding(path.node.name);
-    if (!binding?.constant) return;
+    // Babel treats ES imports as live bindings. Follow their module origin
+    // while still rejecting reassigned locals and invalid import writes.
+    if (!binding || (!binding.constant && (binding.kind !== 'module' || binding.constantViolations.length)))
+      return;
     const origin = binding.path;
     if (origin.isImportDefaultSpecifier() || origin.isImportNamespaceSpecifier() || origin.isImportSpecifier()) {
       if (!origin.parentPath.isImportDeclaration()) return;

@@ -50,6 +50,7 @@ The desktop app manages multiple local Git projects with separate SQLite data. T
 | Install and use the desktop app                 | [User guide](workbench.md)                                                                                                                                                                            |
 | Run scripts or connect an AI agent              | [CLI reference](cli.md) · [AI calling guide](cli-agent.md)                                                                                                                                            |
 | Develop scannable APIs, MCP servers, and Skills | [Developer guide](developer-guide.en.md)                                                                                                                                                              |
+| Explore the project structure and dependencies  | [Architecture guide (中文)](architecture.md)                                                                                                                                                          |
 | Read release changes and contribute             | [Changelog](https://github.com/qq940500529/ifaceforge/blob/main/CHANGELOG.md) · [Build and release](release.md) · [Contributing](https://github.com/qq940500529/ifaceforge/blob/main/CONTRIBUTING.md) |
 
 <details>

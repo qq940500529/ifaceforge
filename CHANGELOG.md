@@ -1,5 +1,11 @@
 # 更新日志 · Changelog
 
+## v1.0.2
+
+- 更新依赖与构建工具，修复 tar、cross-spawn、minimatch、plist 和 semver 相关依赖告警。
+- 适配 Babel 的导入绑定和 Lezer 的 Python 下标节点，保留与现有多语言语法包兼容的 Tree-sitter 运行时。升级后请重新扫描项目。
+- 新增[架构导读](docs/architecture.md)，介绍桌面与 CLI 的调用路径、数据存储、协议执行及依赖用途。
+
 ## v1.0.1
 
 - Windows EXE 同步安装和升级桌面与 CLI。交互和静默安装登记同版本 `ifg`，处理旧独立包的用户 PATH，并继续提供独立 CLI 压缩包。
